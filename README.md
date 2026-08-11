@@ -17,6 +17,7 @@ I build practical developer tools and self-hosted products with TypeScript, Vue,
 ## 开源贡献
 
 - [siteboon/claudecodeui#1132](https://github.com/siteboon/claudecodeui/pull/1132) — 从 Claude CLI 动态读取模型目录，补齐回退、缓存与测试策略。
+- [siteboon/claudecodeui#1135](https://github.com/siteboon/claudecodeui/pull/1135) — 为自托管用户补齐桌面、移动端与折叠侧栏的多语言登出入口。
 - 持续关注 AI Coding、Markdown 工具、自托管与移动端开发体验。
 
 ## 我在使用的技术

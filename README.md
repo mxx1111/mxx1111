@@ -26,6 +26,7 @@ I build practical developer tools and self-hosted products with TypeScript, Vue,
 
 ## 写作与联系
 
+- 个人站：[mxx1111.github.io](https://mxx1111.github.io/)
 - 博客：[雄雄的小课堂](https://blog.csdn.net/qq_34137397)
 - GitHub Issues：欢迎在对应项目中提交问题、建议或使用反馈
 

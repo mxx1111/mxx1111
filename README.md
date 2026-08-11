@@ -11,7 +11,8 @@ I build practical developer tools and self-hosted products with TypeScript, Vue,
 | [mdlook](https://github.com/mxx1111/mdlook) | Markdown 排版、微信公众号发布与 Mac 本地阅读 | Vue、Tauri、AI 排版、自托管图床、桌面端 Release |
 | [Homelab](https://github.com/mxx1111/Homelab) | 把家庭服务器的安全、容器、端口、磁盘与告警集中到一个操作台 | Python、Docker、CrowdSec、多节点监控、[在线演示](https://homelab.88688.team) |
 | [Remote Code Mobile](https://github.com/mxx1111/remote-code-mobile) | 在手机上安全访问 Mac 的 Shell、Claude Code 与 Codex 会话 | React、tmux、ttyd、SSE、Tailscale、安全默认值 |
-| [File2Markdown](https://github.com/mxx1111/file2md) | 在浏览器本地把 PDF、Word、Excel 等文件转换为 Markdown | Vue 3、纯前端处理、文件不上传 |
+| [File2Markdown](https://github.com/mxx1111/file2md) | 在浏览器本地把 PDF、Word、Excel 等文件转换为 Markdown | Vue 3、纯前端处理、文件不上传、[在线体验](https://mxx1111.github.io/file2md/) |
+| [宣坨坨](https://github.com/mxx1111/xuantuotuoV2) | 把山西柳林传统三人扑克玩法做成可直接体验的 Web 游戏 | React、TypeScript、单机 AI、[在线体验](https://mxx1111.github.io/xuantuotuoV2/) |
 | [微信公众号写作 Skill](https://github.com/mxx1111/wechat-mp-writer-skill-mxx) | 从选题、写作、润色、配图到公众号发布的工作流 | OpenClaw Skill、13+ Stars、中文内容创作 |
 
 ## 开源贡献

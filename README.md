@@ -9,11 +9,11 @@ I build practical open-source software for clinical AI safety, developer tooling
 | 项目 | 解决的问题 | 技术与亮点 |
 | --- | --- | --- |
 | [Clinical AI Safety Kit](https://github.com/mxx1111/clinical-ai-safety-kit) | 在医疗 AI 发布前检查高风险输出与 FHIR® 数据结构问题 | Java 21、Spring Boot、确定性规则、FHIR® R4、AI-only 贡献门禁 |
-| [mdlook](https://github.com/mxx1111/mdlook) | Markdown 排版、微信公众号发布与 Mac 本地阅读 | Vue、Tauri、AI 排版、自托管图床、桌面端 Release |
 | [Homelab](https://github.com/mxx1111/Homelab) | 把家庭服务器的安全、容器、端口、磁盘与告警集中到一个操作台 | Python、Docker、CrowdSec、多节点监控、[在线演示](https://homelab.88688.team) |
+| [mdlook](https://github.com/mxx1111/mdlook) | Markdown 排版、微信公众号发布与 Mac 本地阅读 | Vue、Tauri、AI 排版、自托管图床、桌面端 Release |
 | [Remote Code Mobile](https://github.com/mxx1111/remote-code-mobile) | 在手机上安全访问 Mac 的 Shell、Claude Code 与 Codex 会话 | React、tmux、ttyd、SSE、Tailscale、安全默认值 |
-| [File2Markdown](https://github.com/mxx1111/file2md) | 在浏览器本地把 PDF、Word、Excel 等文件转换为 Markdown | Vue 3、纯前端处理、文件不上传、[在线体验](https://mxx1111.github.io/file2md/) |
-| [微信公众号写作 Skill](https://github.com/mxx1111/wechat-mp-writer-skill-mxx) | 从选题、写作、润色、配图到公众号发布的工作流 | OpenClaw Skill、13+ Stars、中文内容创作 |
+
+更多作品：[File2Markdown](https://github.com/mxx1111/file2md)（浏览器本地文档转换） · [微信公众号写作 Skill](https://github.com/mxx1111/wechat-mp-writer-skill-mxx)（AI 内容创作工作流）
 
 ## 开源贡献
 
